@@ -7,5 +7,6 @@ using namespace System;
 int main(cli::array<System::String ^> ^args){
 
 	cout << "Hola Mundo!" << endl;
+	cout << "Segundo" << endl;
     return 0;
 }
