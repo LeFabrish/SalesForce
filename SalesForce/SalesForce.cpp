@@ -6,6 +6,6 @@ using namespace System;
 
 int main(cli::array<System::String ^> ^args){
 
-
+	cout << "Hola Mundo!" << endl;
     return 0;
 }
