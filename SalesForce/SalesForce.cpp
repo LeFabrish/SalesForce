@@ -11,5 +11,7 @@ int main(cli::array<System::String ^> ^args){
 	cout << "Tercer" << endl;
 	cout << "hola" << endl;
 	cout << "Mundo" << endl;
-    return 0;
+	cout << " ahora si hago un cambio" << endl;
+	cout << "EYEYEYEYYE\n";
+	return 0;
 }
